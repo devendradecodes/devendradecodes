@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./GitHub-Banner.png" alt="Devendra Decodes" width="100%" />
+</p>
+
 # Hi there, I'm Devendra Tiwari 👋
 
 ### Backend Engineer | System Design | AI & Automation | Technical Content Creator
