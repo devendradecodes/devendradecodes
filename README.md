@@ -76,8 +76,6 @@ I particularly enjoy working on and learning about:
 
 ## 🎥 Devendra Decodes
 
-![Devendra Decodes](GitHub-Banner.png)
-
 ### Decode. Understand. Build.
 
 Through Devendra Decodes, I break down complex software engineering concepts into simple, practical explanations using real-world examples, code walkthroughs and visual diagrams.
